@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>2026年 ふるさと納税 上限額の試算</title>
+<style>
+@page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+:root{ --navy:#1F3A5F; --teal:#2A9D8F; --tealbg:#E8F5F3; --amber:#E9A23B; --amberbg:#FDF4E5; --red:#C44536; --redbg:#FBECEA; --ink:#2B2B2B; --mute:#6B7280; --line:#E5E7EB; }
+*{box-sizing:border-box}
+body{font-family:"IPAPGothic","IPAGothic",sans-serif;color:var(--ink);font-size:10.5pt;line-height:1.75;margin:0}
+.cover{border-left:8px solid var(--navy);padding:4px 0 6px 16px;margin-bottom:14px}
+.cover .tag{font-size:9pt;color:var(--teal);letter-spacing:.15em;font-weight:bold}
+h1{font-size:21pt;color:var(--navy);margin:2px 0 2px;line-height:1.35}
+.cover .meta{font-size:9pt;color:var(--mute)}
+h2{font-size:14pt;color:#fff;background:var(--navy);padding:5px 12px;border-radius:4px;margin:20px 0 10px;break-after:avoid}
+h2 .no{display:inline-block;background:#fff;color:var(--navy);border-radius:50%;width:22px;height:22px;text-align:center;line-height:22px;font-size:11pt;margin-right:8px}
+h3{font-size:11.5pt;color:var(--navy);border-bottom:2px solid var(--teal);padding-bottom:2px;margin:14px 0 6px;break-after:avoid}
+p{margin:4px 0 8px}
+.hero{background:var(--tealbg);border:2px solid var(--teal);border-radius:8px;padding:12px 16px;margin:8px 0 6px;break-inside:avoid}
+.hero .label{font-size:10pt;color:var(--teal);font-weight:bold}
+.hero .big{font-size:26pt;color:var(--navy);font-weight:bold;line-height:1.3}
+.hero .big small{font-size:12pt}
+.hero .sub{font-size:10pt}
+.ok{background:#fff;border-left:4px solid var(--teal);padding:6px 10px;margin-top:8px;font-size:10pt}
+table{border-collapse:collapse;width:100%;margin:6px 0 4px;font-size:10pt;break-inside:avoid}
+th{background:#F3F4F6;color:var(--navy);text-align:left;padding:6px 8px;border-bottom:2px solid var(--navy)}
+td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.num{text-align:right;white-space:nowrap;font-weight:bold}
+td.why{color:var(--mute);font-size:9pt}
+tr.total td{background:var(--tealbg);font-weight:bold;color:var(--navy);border-bottom:2px solid var(--teal)}
+.formula{background:#F8FAFC;border:1px dashed #94A3B8;border-radius:6px;padding:8px 12px;font-size:10pt;margin:6px 0;break-inside:avoid}
+.box{border-radius:6px;padding:8px 12px;margin:8px 0;break-inside:avoid}
+.box .t{font-weight:bold;margin-bottom:2px}
+.warn{background:var(--redbg);border-left:5px solid var(--red)}
+.warn .t{color:var(--red)}
+.note{background:var(--amberbg);border-left:5px solid var(--amber)}
+.note .t{color:#A86A10}
+.info{background:var(--tealbg);border-left:5px solid var(--teal)}
+.info .t{color:#1E7268}
+.pill{display:inline-block;font-size:8pt;padding:0 6px;border-radius:9px;margin-left:4px;vertical-align:1px}
+.p-ok{background:var(--teal);color:#fff}.p-est{background:var(--amber);color:#fff}
+ul{margin:4px 0 8px;padding-left:20px} li{margin:2px 0}
+.foot{margin-top:18px;border-top:1px solid var(--line);padding-top:6px;font-size:8pt;color:var(--mute)}
+.pb{break-before:page}
+</style></head><body>
+
+<div class="cover">
+  <div class="tag">FURUSATO NOZEI 2026</div>
+  <h1>2026年 ふるさと納税の上限額の試算<br><span style="font-size:13pt">マンション売却があった年の計算</span></h1>
+  <div class="meta">作成日：2026年12月10日　｜　概算です。最終確認は税務署・税理士・市区町村へ</div>
+</div>
+
+<h2><span class="no">1</span>結論</h2>
+<div class="hero">
+  <div class="label">今年寄付しても損をしない目安（自己負担2,000円）</div>
+  <div class="big">約 55 万円 <small>まで（安全側）</small></div>
+  <div class="sub">計算の取り方によって、上限は <b>約55.5万円〜約59.3万円</b> になります。迷ったら <b>55万円以内</b> がおすすめです。</div>
+  <div class="ok">✔ 別のAIが出した <b>40万円</b> は上限の内側です。<b>損はしません</b>。あと十数万円寄付できる余地がある、というだけです。</div>
+</div>
+
+<h3>この試算の前提</h3>
+<ul>
+  <li>マンションを売却したのは <b>2026年中</b></li>
+  <li>給与・年金など、<b>ほかの収入はない</b></li>
+  <li>「マイホームを売ったときの <b>3,000万円特別控除</b>」を使う<br><span style="color:var(--mute);font-size:9pt">＝自分が住んでいた家を売った場合、売却益から3,000万円を差し引ける制度</span></li>
+  <li>20年住んだ（10年を超えて持っていた）ので、<b>税率が低くなる特例</b>（軽減税率）が使える</li>
+</ul>
+
+<h2><span class="no">2</span>売却益（譲渡所得）の計算</h2>
+<p>ふるさと納税の上限は「その年の住民税の額」で決まります。そのため、まず売却益を計算します。</p>
+
+<h3>2-1　購入価格を「土地」と「建物」に分ける</h3>
+<p>建物は年数とともに価値が減ったとみなされるので、土地と分けて計算します。<b>購入時に払った消費税260万円</b>から、建物の価格を逆算できます。</p>
+<table>
+<tr><th style="width:38%">項目</th><th style="width:20%">金額</th><th>計算のしかた</th></tr>
+<tr><td>建物（税抜）</td><td class="num">5,200万円</td><td class="why">消費税260万円 ÷ 5%（2006年頃の税率）</td></tr>
+<tr><td>建物（税込）</td><td class="num">5,460万円</td><td class="why">5,200万円 ＋ 260万円</td></tr>
+<tr><td>土地</td><td class="num">3,990万円</td><td class="why">9,450万円 − 5,460万円</td></tr>
+</table>
+<div class="box info"><div class="t">消費税260万円は「関係ない」どころか重要な数字です</div>建物の値段を割り出す手がかりになります。売買契約書に建物価格が書かれていれば、そちらを使うのが正確です。</div>
+
+<h3>2-2　売却益を出す</h3>
+<table>
+<tr><th style="width:38%">項目</th><th style="width:20%">金額</th><th>計算のしかた</th></tr>
+<tr><td>建物の目減り分（減価償却費）</td><td class="num">約1,474万円</td><td class="why">住まい用の鉄筋コンクリート造は年1.5%<br>5,460万円 × 0.9 × 1.5% × 20年</td></tr>
+<tr><td>取得費（いまの帳簿上の価値）</td><td class="num">約7,976万円</td><td class="why">9,450万円 − 1,474万円</td></tr>
+<tr><td>売却にかかった費用</td><td class="num">510万円</td><td class="why">リフォーム代・仲介手数料（※4章を参照）</td></tr>
+<tr><td>売却益</td><td class="num">約8,514万円</td><td class="why">1億7,000万円 − 7,976万円 − 510万円</td></tr>
+<tr class="total"><td>3,000万円控除のあとの課税額</td><td class="num">約5,514万円</td><td class="why" style="color:var(--navy)">8,514万円 − 3,000万円</td></tr>
+</table>
+
+<h2><span class="no">3</span>ふるさと納税の上限を出す</h2>
+
+<h3>3-1　住民税（所得割）</h3>
+<p>課税額が6,000万円以下なので、軽減税率の <b>住民税4%</b> がかかります。</p>
+<div class="formula">5,514.2万円 × 4% ＝ <b>約220.6万円</b>（＝住民税の所得割額）</div>
+<p style="font-size:9pt;color:var(--mute)">※ 所得が2,500万円を超えるため、基礎控除はゼロになります。国民健康保険料などを払っていれば、その分だけ少し下がります（下がり幅は小さい）。</p>
+
+<h3>3-2　上限額の計算式</h3>
+<div class="formula">上限額 ＝ 住民税の所得割額 × 20% ÷（90% − 所得税率 × 1.021）＋ 2,000円</div>
+<p>住民税の所得割額の20%は <b>約44.1万円</b> です。式の中の「所得税率」には、次の2通りの考え方があります。</p>
+<table>
+<tr><th style="width:38%">使う所得税率</th><th style="width:20%">上限額</th><th>補足</th></tr>
+<tr><td>10%（軽減税率）</td><td class="num">約55.5万円</td><td class="why">低いほうの値。<b>安全側</b></td></tr>
+<tr><td>15%（通常の長期譲渡）</td><td class="num">約59.3万円</td><td class="why">一般的な早見表の値</td></tr>
+</table>
+<div class="box note"><div class="t">どちらの税率を使うかは確認できていません <span class="pill p-est">未確認</span></div>軽減税率のときにどちらの税率を使うのか、一次資料（法令の条文）では確かめられませんでした。だから <b>低いほうの55万円</b> を目安にしています。</div>
+
+<h2><span class="no">4</span>気をつけること</h2>
+
+<div class="box warn"><div class="t">① 寄付は12月31日までに「支払い完了」 <span class="pill p-ok">確認済</span></div>今年分になるのは、<b>今年中に支払った寄付</b>だけです。年末はサイトが混み合うので、早めに済ませてください。</div>
+
+<div class="box warn"><div class="t">② 確定申告が必要です（ワンストップ特例は使えません）</div>家を売ったので、もともと確定申告が必要です。ワンストップ特例（＝申告をせずに控除を受ける方法）は使えません。<b>2027年2月〜3月の確定申告</b>で、売却とふるさと納税を一緒に申告してください。寄付先から届く「寄附金受領証明書」は捨てずに保管してください。</div>
+
+<div class="box note"><div class="t">③ 住み替え先で住宅ローン控除を使う予定はありますか</div>3,000万円控除を使うと、新しい家で <b>住宅ローン控除が使えない年</b> が出ることがあります。予定があれば、申告の前に税務署か税理士に確認してください。</div>
+
+<div class="box note"><div class="t">④ リフォーム代が「売却の費用」と認められない可能性</div>国税庁は、維持・管理のための修繕費は売却の費用に入らないとしています。認められなかった場合は売却益が増えるので、上限は <b>上がる</b> 方向です。上限が下がる心配はありません。</div>
+
+<div class="box info"><div class="t">⑤ 返礼品の選び方</div>枕やシャワーヘッドのように長く使う物を選ぶのは良い考えだと思います。Amazonふるさと納税がいま使えるかは、この資料では確かめていません。</div>
+
+<h3>最終確認のおすすめ</h3>
+<ul>
+  <li>売買契約書に <b>建物価格</b> が書かれていれば、その金額で計算し直す</li>
+  <li>「ふるさとチョイス」の詳細シミュレーターに、譲渡所得を入れて確認する</li>
+  <li>確定申告の際に、税務署の相談窓口か税理士に確認する</li>
+</ul>
+
+<div class="foot">
+出典：国税庁 タックスアンサー No.3255「譲渡費用となるもの」／守谷市「ふるさと納税の寄付金上限額を知りたい方へ」／神戸市 寄附金控除資料／ふるさとチョイス 控除上限額シミュレーション。<br>
+本資料は概算です。税額は申告内容や個別の事情で変わります。
+</div>
+</body></html>
